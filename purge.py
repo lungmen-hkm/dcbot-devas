@@ -1,7 +1,7 @@
 import os
 import time
 import requests
-from config import TOKEN, SCHOLARSHIP_CHANNEL_ID, EXCHANGE_CHANNEL_ID
+from config import TOKEN, SCHOLARSHIP_CHANNEL_ID, EXCHANGE_CHANNEL_ID, SCHOLARSHIP_HISTORY_FILE, EXCHANGE_HISTORY_FILE
 
 HEADERS = {"Authorization": f"Bot {TOKEN}"}
 
@@ -28,7 +28,7 @@ if __name__ == "__main__":
     if EXCHANGE_CHANNEL_ID != SCHOLARSHIP_CHANNEL_ID:
         purge_channel(EXCHANGE_CHANNEL_ID)
 
-    for f in ["seen_scholarships.json", "seen_exchanges.json"]:
+    for f in [SCHOLARSHIP_HISTORY_FILE, EXCHANGE_HISTORY_FILE]:
         if os.path.exists(f):
             os.remove(f)
     print("Channel bersih & riwayat JSON sudah di-reset!")

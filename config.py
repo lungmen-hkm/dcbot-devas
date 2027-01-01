@@ -16,8 +16,10 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0"
     }
 
+DATA_DIR = os.environ.get("DATA_DIR", ".")
+
 # --- MODUL 1: BEASISWA S1 ---
-SCHOLARSHIP_HISTORY_FILE = "seen_scholarships.json"
+SCHOLARSHIP_HISTORY_FILE = os.path.join(DATA_DIR, "seen_scholarships.json")
 SCHOLARSHIP_FEEDS = [
     {"name": "Scholars4Dev", "url": "https://www.scholars4dev.com/feed/"},
     {"name": "Indbeasiswa", "url": "https://indbeasiswa.com/feed"},
@@ -34,7 +36,7 @@ SCHOLARSHIP_KEYWORDS = [
 ]
 
 # --- MODUL 2: PERTUKARAN PELAJAR & CAMP ---
-EXCHANGE_HISTORY_FILE = "seen_exchanges.json"
+EXCHANGE_HISTORY_FILE = os.path.join(DATA_DIR, "seen_exchanges.json")
 EXCHANGE_FEEDS = [
     {"name": "Bina Antarbudaya", "url": "https://binaantarbudaya.or.id/feed/"},
     {"name": "Opportunities Corners", "url": "https://opportunitiescorners.com/feed/"},

@@ -11,7 +11,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-RUN useradd -m -u 10001 botuser && chown -R botuser:botuser /app
+RUN useradd -m -u 10001 botuser \
+    && mkdir -p /data \
+    && chown -R botuser:botuser /app /data
 USER botuser
 
 CMD ["python", "main.py"]
