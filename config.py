@@ -2,6 +2,7 @@ import os
 
 # --- DISCORD CREDENTIALS & IDs ---
 TOKEN = os.environ.get("DISCORD_BOT_TOKEN") or "MTU4MDk0ODM0ODYyODc2Mjc5Nw.GayHjw.SfMgQJjArdaTVB3bePygmhMcGpsUEWPIYk92kY"
+# --- Nice try kiddo, i already generate a new one
 GUILD_ID = "1580760426759721063"
 VOICE_CHANNEL_ID = "1580760428064145431"
 
